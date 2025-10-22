@@ -1,10 +1,5 @@
 [
   {
-    "id": "022e6a53-991b-46f9-b345-a26f1d11b83b",
-    "title": "Updated Note Ltfu",
-    "content": "Updated content"
-  },
-  {
     "id": "db6f345d-6ee7-45c0-9b6c-c7bfa7109917",
     "title": "Understanding POST Requests",
     "content": "POST requests are used to create new resources. Use the API tester to create your own note!"
