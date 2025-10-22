@@ -1,0 +1,17 @@
+[
+  {
+    "id": "022e6a53-991b-46f9-b345-a26f1d11b83b",
+    "title": "Welcome to REST API Learning",
+    "content": "This is a sample note to help you understand GET requests. Try fetching this note using the API tester!"
+  },
+  {
+    "id": "db6f345d-6ee7-45c0-9b6c-c7bfa7109917",
+    "title": "Understanding POST Requests",
+    "content": "POST requests are used to create new resources. Use the API tester to create your own note!"
+  },
+  {
+    "title": "Test Note 9K95xf",
+    "content": "This is a test note created by automated testing",
+    "id": "78a46ea0-afeb-4170-95c9-3dd8df2c9bb6"
+  }
+]
